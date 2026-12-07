@@ -16,8 +16,8 @@ turn it sideways, and a full-screen calendar or clock fades in. Turn it upright 
 
 ## Highlights
 
-- **Six styles**, swipe sideways on the clock to change: Calendar, Analog, Lines, Digital, Float, Agenda.
-- **Seven colour themes**, with a live preview of each in the app.
+- **Seven styles**, swipe sideways on the clock to change: Calendar, Analog, Lines, Digital, Float, Agenda, Dial.
+- **Twelve colour themes**, with a live preview of each in the app.
 - **Wake on charge**: opens by itself when the phone is charging and turned sideways.
 - **Quick Settings tile** for a phone on a stand with no charger: opens when the phone is sideways, ends when it isn't.
 - **Works over the lock screen** and wakes the display.
@@ -35,6 +35,8 @@ turn it sideways, and a full-screen calendar or clock fades in. Turn it upright 
 | ![Lines](docs/images/style-lines.png) | ![Digital](docs/images/style-digital.jpg) |
 | **Float** | **Agenda** |
 | ![Float](docs/images/style-float.png) | ![Agenda](docs/images/style-agenda.png) |
+| **Dial** | |
+| ![Dial](docs/images/style-dial.png) | |
 
 - **Calendar**: Monday-first month grid with today circled, a large serif date behind it, the month and the time on
   one line (aligned with the first and last weekday letters).
@@ -45,13 +47,14 @@ turn it sideways, and a full-screen calendar or clock fades in. Turn it upright 
 - **Digital**: the time as large as the screen allows (sized to fill the width), on a soft gradient.
 - **Float**: chunky rounded digits that overlap, slightly tilted, with no colon. Themes that would look the same in
   Float (Dark, Ocean, Steel) are skipped when you swipe through colours there.
+- **Dial**: a round face inspired by Bauhaus Clock (not affiliated): raised silver chips with a glowing strip every 5 minutes, fine minute ticks, small minute numerals turned to follow the rim, wide hour numerals, slim silver hands and a hair-thin second hand. The glow colour follows the theme.
 - **Agenda**: a compact analog clock on the left, today's events on the right under a "TODAY" heading with the date (timed events only, up to four, from the phone's
   calendars). Halo asks for read-only calendar access only when you pick Agenda. The events also show on the lock
   screen, so anyone who sees the phone sees today's event titles. The in-app preview uses sample events.
 
 ## Colours
 
-Seven themes: **Classic, Forest, Night, Steel, Mist, Ocean, Dark.** (Similar-looking themes are kept apart, so each swipe is a clear change.) Steel is soft light blue on deep
+Twelve themes: **Classic, Forest, Night, Steel, Mist, Ocean, Dark, Navy, Meadow, Sage, Pearl, Onyx.** Navy, Meadow, Sage, Pearl and Onyx were added for the Dial but work with every style. Onyx is pure black. (Similar-looking themes are kept apart, so each swipe is a clear change.) Steel is soft light blue on deep
 navy and Mist is white on soft grey-green; both look best with Digital. Every theme works with every style.
 
 | Classic | Night | Ocean |
@@ -120,6 +123,7 @@ Notes:
 
 - Calendar design inspired by **Duo Calendar** by Radoslav Bali. Clock faces inspired by **iOS StandBy**.
 - The "Halo" wordmark and the large calendar date are set in **Playfair Display**, under the SIL Open Font License 1.1
-  ([`licenses/PlayfairDisplay-OFL.txt`](licenses/PlayfairDisplay-OFL.txt)).
+  ([`licenses/PlayfairDisplay-OFL.txt`](licenses/PlayfairDisplay-OFL.txt)). The Dial's numerals are set in **Michroma**, also SIL OFL 1.1
+  ([`licenses/Michroma-OFL.txt`](licenses/Michroma-OFL.txt)).
 
 © 2026 James Joice. All rights reserved. See [`LICENSE`](LICENSE). The source code is private.
